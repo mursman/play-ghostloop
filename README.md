@@ -2,7 +2,7 @@
 
 **Your past runs hunt you.**
 
-Every run lasts 20 seconds a loop. Dodge, collect shards, survive — and when the loop resets, everything you just did comes back as a ghost that replays it exactly. Touch your own ghost and you die. Survive long enough and the arena fills with eight of your past selves, all flying their old routes at once. How long can you outrun *you*?
+GHOST LOOP is a **time loop dodge game** for Android — an arcade dodger where your own ghost replay is the enemy. Every run lasts 20 seconds a loop. Dodge, collect shards, survive — and when the loop resets, everything you just did comes back as a ghost that replays it exactly. Touch your own ghost and you die. Survive long enough and the arena fills with eight of your past selves, all flying their old routes at once. One finger is the whole control scheme, and the game plays fully offline. How long can you outrun *you*?
 
 ## How it plays
 
